@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 echo "this is the login feature branch file code testing"
 This is the login fearute changes
 again changes
+=======
+this is the new changes on the login page
+>>>>>>> signup-feature
